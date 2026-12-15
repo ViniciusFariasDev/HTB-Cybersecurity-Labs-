@@ -1,49 +1,9 @@
-# HTB Academy – Footprinting | SMB Enumeration
+# HTB Academy – Footprinting | SMB
 
-## Overview
+During this lab, I used `nmap` with the `-sV` and `-p139,445` parameters to identify SMB services and their versions, discovering Samba smbd 4 running on the target.
 
-Practical SMB enumeration in an authorized HTB Academy laboratory, focusing on service identification, shared resources, and domain discovery.
+I then used `smbclient` to identify available network shares. After establishing a connection, I used `ls` and `cd` to navigate directories, `get` to download the requested file, and `cat` to read its contents.
 
-## Activities Performed
+I also performed a reverse DNS lookup using `nslookup`, which returned NXDOMAIN. Afterward, I explored `rpcclient` to understand domain identification and used `netsharegetinfo` to retrieve additional share information, including its customized description and filesystem path.
 
-- Identified open SMB ports: 139 and 445.
-- Identified Samba smbd 4.
-- Discovered the `sambashare` network share.
-- Navigated shared directories and attempted file transfer.
-- Performed reverse DNS lookup, receiving NXDOMAIN.
-- Explored RPCclient for domain identification.
-
-## Tools and Commands
-
-| Command | Purpose |
-|---|---|
-| nmap | Service enumeration |
-| smbclient | SMB share enumeration |
-| ls | List files |
-| cd | Navigate directories |
-| get | Download files |
-| cat | Read file contents |
-| nslookup | DNS resolution |
-| rpcclient | RPC queries |
-
-## Key Takeaways
-
-- Understanding SMB and Samba services.
-- Identifying network shares and exposed resources.
-- Understanding SMB file transfers.
-- Correlating information across different network services.
-
-## Progress
-
-- [x] Service identification
-- [x] Share enumeration
-- [x] File navigation
-- [ ] Domain identification
-
-**Status:** In progress.
-
-**Author:** Vinicius Farias  
-**Learning Path:** HTB Academy – CPTS
-
-<img width="1042" height="347" alt="image" src="https://github.com/user-attachments/assets/f119c889-d8f3-4a2b-8dc9-b1f8ed6cbb75" />
-
+Through this exercise, I improved my understanding of SMB enumeration, RPC communication, anonymous sessions, file transfers, and the security risks associated with misconfigured network shares.
