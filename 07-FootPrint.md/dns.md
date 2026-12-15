@@ -8,7 +8,6 @@ I also used `dnsenum` and SecLists wordlists to explore subdomain enumeration an
 
 Through this exercise, I improved my understanding of DNS records, zone transfers, subdomain enumeration, and the security risks associated with misconfigured DNS servers.
 
-**Progress: 3/4 questions completed.**
 <img width="982" height="666" alt="image" src="https://github.com/user-attachments/assets/852922e5-3601-4782-8ce5-c896c15068a6" />
 <img width="1116" height="637" alt="image" src="https://github.com/user-attachments/assets/fc894769-ca00-4b92-a1fa-465c8aad38d2" />
 <img width="1113" height="682" alt="image" src="https://github.com/user-attachments/assets/14af9a92-819b-4fdd-905b-9db0bf1bfacf" />
